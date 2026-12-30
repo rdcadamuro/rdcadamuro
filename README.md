@@ -12,7 +12,7 @@
   &nbsp;
   <img src="https://img.shields.io/badge/Focus-Metagenomics%20%7C%20Viromics-334336?style=flat-square" alt="focus"/>
   &nbsp;
-  <img src="https://img.shields.io/badge/Location-Burgos%20ES%20%E2%86%94%20Brasil%20BR-A45C3D?style=flat-square" alt="location"/>
+  <img src="https://img.shields.io/badge/Location-Florian%C3%B3polis%20SC%2C%20Brasil-A45C3D?style=flat-square" alt="location"/>
 </p>
 
 ---
@@ -24,7 +24,7 @@ researcher = {
     "name"      : "Rafael Dorighello Cadamuro",
     "degree"    : "PhD em Bioinformática",
     "research"  : ["Metagenômica", "Viromics", "Análise de fagos", "Oxford Nanopore"],
-    "location"  : "Burgos, Espanha  ←→  Brasil",
+    "location"  : "Florianópolis, SC, Brasil",
     "languages" : ["Python", "R", "Bash"],
 }
 ```
