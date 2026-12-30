@@ -4,7 +4,7 @@
 </p>
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/rdcadamuro/rdcadamuro/main/logo.png" width="260" alt="Bioinfo for All"/>
+  <a href="https://bioinfostart.com"><img src="https://raw.githubusercontent.com/rdcadamuro/rdcadamuro/main/logo-bioinfostart.png" width="320" alt="Bioinfo Start"/></a>
 </p>
 
 <p align="center">
